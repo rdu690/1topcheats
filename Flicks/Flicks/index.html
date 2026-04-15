@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TopCheats — Premium Roblox Configs &amp; Scripts</title>
+    <meta
+      name="description"
+      content="TopCheats offers premium undetected Roblox configs and scripts with instant delivery, regular updates, and 24/7 support."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              neon: "#00FF9F",
+              cyanx: "#00E9FF",
+              darkbg: "#050507",
+            },
+            boxShadow: {
+              neon: "0 0 20px rgba(0,255,159,0.28)",
+              cyan: "0 0 20px rgba(0,233,255,0.22)",
+            },
+            keyframes: {
+              float: {
+                "0%, 100%": { transform: "translateY(0px)" },
+                "50%": { transform: "translateY(-8px)" },
+              },
+              pulseSoft: {
+                "0%, 100%": { opacity: 0.9 },
+                "50%": { opacity: 1 },
+              },
+            },
+            animation: {
+              float: "float 4s ease-in-out infinite",
+              pulseSoft: "pulseSoft 3s ease-in-out infinite",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background-color: #050507;
+        background-image:
+          linear-gradient(rgba(0, 255, 159, 0.07) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(0, 233, 255, 0.05) 1px, transparent 1px),
+          radial-gradient(circle at 20% 10%, rgba(0, 255, 159, 0.08), transparent 35%),
+          radial-gradient(circle at 85% 5%, rgba(0, 233, 255, 0.08), transparent 35%);
+        background-size:
+          46px 46px,
+          46px 46px,
+          100% 100%,
+          100% 100%;
+      }
+      .glass {
+        backdrop-filter: blur(10px);
+        background: rgba(10, 10, 14, 0.74);
+      }
+      .card-border {
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .card-hover:hover {
+        border-color: rgba(0, 255, 159, 0.55);
+        box-shadow: 0 0 24px rgba(0, 255, 159, 0.18);
+      }
+      .hidden-fade {
+        opacity: 0;
+        transform: translateY(8px);
+        transition: all 0.2s ease;
+      }
+      .show-fade {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .product-thumb {
+        height: 10rem;
+        background: linear-gradient(180deg, #0c0c0e 0%, #000 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem 1.25rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .product-thumb img {
+        width: auto;
+        height: auto;
+        max-height: 7.5rem;
+        max-width: min(100%, 15rem);
+        object-fit: contain;
+        flex-shrink: 0;
+      }
+      .feature-thumb {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 18rem;
+        height: 18rem;
+        background: #000;
+        padding: 1.5rem 1.25rem;
+      }
+      @media (min-width: 768px) {
+        .feature-thumb {
+          min-height: 24rem;
+          height: 24rem;
+        }
+      }
+      .feature-thumb img {
+        width: auto;
+        height: auto;
+        max-height: 100%;
+        max-width: 100%;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+  <body class="text-zinc-100 antialiased">
+    <div class="fixed inset-0 pointer-events-none">
+      <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/45"></div>
+    </div>
+
+    <nav class="sticky top-0 z-40 border-b border-white/10 glass">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="h-16 flex items-center justify-between">
+          <a href="#home" class="text-2xl font-black tracking-tight">
+            <span class="text-white">Top</span><span class="text-neon">Cheats</span>
+          </a>
+          <div class="hidden md:flex items-center gap-7 text-sm text-zinc-300">
+            <a href="#home" class="hover:text-neon transition">Home</a>
+            <a href="#products" class="hover:text-neon transition">Products</a>
+            <a href="#features" class="hover:text-neon transition">Features</a>
+            <a href="cfgs.html" class="hover:text-neon transition">CFGs</a>
+          </div>
+          <div class="flex items-center gap-3">
+            <button
+              type="button"
+              class="discord-cta px-4 py-2 rounded-lg bg-neon text-black font-semibold hover:shadow-neon transition"
+            >
+              Discord
+            </button>
+            <a
+              href="cfgs.html"
+              class="hidden sm:inline-flex px-4 py-2 rounded-lg border border-white/15 text-sm font-semibold text-zinc-200 hover:border-neon hover:text-neon transition"
+              >Catalog</a
+            >
+            <button
+              type="button"
+              class="discord-cta w-10 h-10 rounded-lg border border-white/15 hover:border-neon hover:text-neon transition grid place-content-center"
+              aria-label="Open cart"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 4h2l2.4 10.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H7" />
+                <circle cx="10" cy="19" r="1.5" />
+                <circle cx="18" cy="19" r="1.5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main id="home" class="relative z-10">
+      <section class="pt-16 pb-12 md:pt-24 md:pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <p class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-neon/30 text-xs text-neon/90 mb-6 animate-pulseSoft">
+            Trusted by competitive players
+          </p>
+          <h1 class="text-5xl sm:text-6xl md:text-7xl font-black leading-tight tracking-tight">
+            <span class="text-white">Top</span><span class="text-neon">Cheats</span>
+          </h1>
+          <p class="mt-5 text-zinc-300 max-w-2xl mx-auto text-base sm:text-lg">
+            Premium Undetected Roblox Configs &amp; Scripts • Instant Delivery
+          </p>
+
+          <div class="mt-8 max-w-2xl mx-auto">
+            <div class="relative">
+              <input
+                id="productSearch"
+                type="text"
+                placeholder="Search products (UE, Matcha, Matrix...)"
+                class="w-full rounded-xl border border-white/15 bg-black/40 px-4 py-3 pl-11 outline-none focus:border-neon/80 focus:shadow-neon transition"
+              />
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-zinc-400 absolute left-3 top-1/2 -translate-y-1/2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m21 21-4.3-4.3m1.8-5A6.8 6.8 0 1 1 4.9 11.7a6.8 6.8 0 0 1 13.6 0Z" />
+              </svg>
+            </div>
+            <p id="searchStatus" class="text-xs text-zinc-400 mt-2 h-4"></p>
+          </div>
+
+          <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+            <a
+              href="#products"
+              class="px-7 py-3 rounded-xl border border-neon/70 text-neon font-semibold hover:bg-neon/10 hover:shadow-neon transition"
+            >
+              Browse Products
+            </a>
+            <button
+              type="button"
+              class="discord-cta px-7 py-3 rounded-xl bg-neon text-black font-bold hover:shadow-neon transition"
+            >
+              Join Discord
+            </button>
+          </div>
+
+          <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-3 text-sm">
+            <div class="rounded-xl border border-white/10 bg-black/40 py-3">200+ Loyal Customers</div>
+            <div class="rounded-xl border border-white/10 bg-black/40 py-3">250+ Products Sold</div>
+            <div class="rounded-xl border border-white/10 bg-black/40 py-3">24/7 Support</div>
+            <div class="rounded-xl border border-white/10 bg-black/40 py-3">5.0★ Rating</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-14 md:pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-2 gap-8 items-center rounded-3xl border border-neon/30 bg-black/55 p-6 md:p-10 shadow-neon">
+            <div>
+              <p class="text-xs uppercase tracking-[0.2em] text-cyanx font-semibold">Featured Product</p>
+              <h2 class="mt-3 text-2xl md:text-4xl font-extrabold">UE Configs — High-Performance Rivals Config</h2>
+              <ul class="mt-6 space-y-3 text-zinc-200">
+                <li class="flex items-start gap-3"><span class="text-neon mt-1">✓</span>Top Accuracy</li>
+                <li class="flex items-start gap-3"><span class="text-neon mt-1">✓</span>Instant Delivery</li>
+                <li class="flex items-start gap-3"><span class="text-neon mt-1">✓</span>Regular Updates</li>
+                <li class="flex items-start gap-3"><span class="text-neon mt-1">✓</span>Undetected &amp; Safe</li>
+              </ul>
+              <div class="mt-8 flex flex-wrap items-center gap-4">
+                <p class="text-4xl font-black text-neon">$10</p>
+                <button
+                  type="button"
+                  class="discord-cta px-6 py-3 rounded-xl bg-neon text-black font-black tracking-wide hover:shadow-neon transition"
+                >
+                  PURCHASE NOW
+                </button>
+              </div>
+            </div>
+            <div class="animate-float">
+              <div class="rounded-2xl overflow-hidden border border-white/10 shadow-cyan">
+                <div class="feature-thumb">
+                  <img src="assets/ue.png" alt="Featured Roblox config preview" loading="lazy" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="pb-14 md:pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-10">
+            <h3 class="text-3xl md:text-4xl font-black">Why Cheaters Choose TopCheats</h3>
+            <p class="text-zinc-400 mt-2">Built for performance, safety, and fast support.</p>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <article class="card-hover card-border rounded-2xl p-6 bg-black/45 transition">
+              <p class="text-neon text-2xl">⚙️</p>
+              <h4 class="mt-3 text-lg font-bold">Premium Configs</h4>
+              <p class="mt-2 text-sm text-zinc-400">Optimized for competitive gameplay with reliable consistency.</p>
+            </article>
+            <article class="card-hover card-border rounded-2xl p-6 bg-black/45 transition">
+              <p class="text-neon text-2xl">🛡️</p>
+              <h4 class="mt-3 text-lg font-bold">Undetected</h4>
+              <p class="mt-2 text-sm text-zinc-400">Regularly tested and maintained for safer usage patterns.</p>
+            </article>
+            <article class="card-hover card-border rounded-2xl p-6 bg-black/45 transition">
+              <p class="text-neon text-2xl">💬</p>
+              <h4 class="mt-3 text-lg font-bold">24/7 Support</h4>
+              <p class="mt-2 text-sm text-zinc-400">Fast Discord support whenever you need setup help.</p>
+            </article>
+            <article class="card-hover card-border rounded-2xl p-6 bg-black/45 transition">
+              <p class="text-neon text-2xl">🔄</p>
+              <h4 class="mt-3 text-lg font-bold">Regular Updates</h4>
+              <p class="mt-2 text-sm text-zinc-400">Frequent improvements and fixes to keep every config fresh.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="pb-14 md:pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex items-end justify-between mb-8">
+            <div>
+              <h3 class="text-3xl md:text-4xl font-black">All Products</h3>
+              <p class="text-zinc-400 mt-2">Choose your build and get access instantly.</p>
+            </div>
+          </div>
+
+          <div id="productGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <article data-product-card data-name="UE Configs" class="card-hover card-border rounded-2xl overflow-hidden bg-black/45 transition-transform duration-300 hover:-translate-y-1">
+              <div class="product-thumb">
+                <img src="assets/ue.png" alt="UE Config preview" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <h4 class="text-xl font-extrabold">UE Configs</h4>
+                <p class="text-neon text-2xl font-black mt-2">$10</p>
+                <p class="text-sm text-zinc-400 mt-2">High-performance rivals setup focused on accuracy and smooth aim.</p>
+                <button type="button" class="discord-cta mt-5 w-full py-2.5 rounded-lg border border-neon text-neon font-semibold hover:bg-neon/10 transition">PURCHASE</button>
+              </div>
+            </article>
+
+            <article data-product-card data-name="MATCHA" class="rounded-2xl overflow-hidden bg-black/55 border-2 border-neon shadow-neon transition-transform duration-300 hover:-translate-y-1">
+              <div class="product-thumb">
+                <img src="assets/matcha.png" alt="Matcha Config preview" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <span class="inline-block text-[10px] tracking-wider font-bold px-2 py-1 rounded-full bg-neon text-black">MOST POPULAR</span>
+                <h4 class="text-xl font-extrabold mt-2">MATCHA</h4>
+                <p class="text-neon text-2xl font-black mt-2">$10</p>
+                <p class="text-sm text-zinc-300 mt-2">Balanced config for strong tracking, smooth recoil feel, and speed.</p>
+                <button type="button" class="discord-cta mt-5 w-full py-2.5 rounded-lg bg-neon text-black font-bold hover:shadow-neon transition">PURCHASE</button>
+              </div>
+            </article>
+
+            <article data-product-card data-name="MATRIX" class="card-hover card-border rounded-2xl overflow-hidden bg-black/45 transition-transform duration-300 hover:-translate-y-1">
+              <div class="product-thumb">
+                <img src="assets/matrix.png" alt="Matrix Config preview" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <h4 class="text-xl font-extrabold">MATRIX</h4>
+                <p class="text-neon text-2xl font-black mt-2">$10</p>
+                <p class="text-sm text-zinc-400 mt-2">Fast-response profile optimized for aggressive movement players.</p>
+                <button type="button" class="discord-cta mt-5 w-full py-2.5 rounded-lg border border-neon text-neon font-semibold hover:bg-neon/10 transition">PURCHASE</button>
+              </div>
+            </article>
+
+            <article data-product-card data-name="KICIA" class="card-hover card-border rounded-2xl overflow-hidden bg-black/45 transition-transform duration-300 hover:-translate-y-1">
+              <div class="product-thumb">
+                <img src="assets/kicia.png" alt="Kicia Config preview" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <h4 class="text-xl font-extrabold">KICIA</h4>
+                <p class="text-neon text-2xl font-black mt-2">$10</p>
+                <p class="text-sm text-zinc-400 mt-2">Precision-first tuning for cleaner flicks and stable micro-adjustments.</p>
+                <button type="button" class="discord-cta mt-5 w-full py-2.5 rounded-lg border border-neon text-neon font-semibold hover:bg-neon/10 transition">PURCHASE</button>
+              </div>
+            </article>
+
+            <article data-product-card data-name="FFLAGS" class="card-hover card-border rounded-2xl overflow-hidden bg-black/45 transition-transform duration-300 hover:-translate-y-1">
+              <div class="product-thumb">
+                <img src="assets/fflags.png" alt="FFLAGS pack preview" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <h4 class="text-xl font-extrabold">FFLAGS</h4>
+                <p class="text-neon text-2xl font-black mt-2">$5</p>
+                <p class="text-sm text-zinc-400 mt-2">Performance flags pack for smoother FPS and cleaner experience.</p>
+                <button type="button" class="discord-cta mt-5 w-full py-2.5 rounded-lg border border-neon text-neon font-semibold hover:bg-neon/10 transition">PURCHASE</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-16 md:pb-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h3 class="text-3xl md:text-4xl font-black text-center">Frequently Asked Questions</h3>
+          <div class="mt-8 space-y-3" id="faqList">
+            <div class="faq-item rounded-xl border border-white/10 bg-black/45 overflow-hidden">
+              <button type="button" class="faq-toggle w-full p-4 text-left font-semibold flex items-center justify-between">
+                How do I receive my config key?
+                <span class="text-neon">+</span>
+              </button>
+              <div class="faq-content hidden-fade max-h-0 overflow-hidden px-4 pb-0 text-zinc-400 text-sm">
+                After clicking purchase, you are redirected to Discord where our ticket bot handles instant key delivery.
+              </div>
+            </div>
+            <div class="faq-item rounded-xl border border-white/10 bg-black/45 overflow-hidden">
+              <button type="button" class="faq-toggle w-full p-4 text-left font-semibold flex items-center justify-between">
+                Are these scripts undetected?
+                <span class="text-neon">+</span>
+              </button>
+              <div class="faq-content hidden-fade max-h-0 overflow-hidden px-4 pb-0 text-zinc-400 text-sm">
+                Our products are maintained and tested with a strong focus on safety, with regular updates when required.
+              </div>
+            </div>
+            <div class="faq-item rounded-xl border border-white/10 bg-black/45 overflow-hidden">
+              <button type="button" class="faq-toggle w-full p-4 text-left font-semibold flex items-center justify-between">
+                Do I get free updates?
+                <span class="text-neon">+</span>
+              </button>
+              <div class="faq-content hidden-fade max-h-0 overflow-hidden px-4 pb-0 text-zinc-400 text-sm">
+                Yes. Every active product receives updates and optimization patches through our Discord channels.
+              </div>
+            </div>
+            <div class="faq-item rounded-xl border border-white/10 bg-black/45 overflow-hidden">
+              <button type="button" class="faq-toggle w-full p-4 text-left font-semibold flex items-center justify-between">
+                What payment methods are supported?
+                <span class="text-neon">+</span>
+              </button>
+              <div class="faq-content hidden-fade max-h-0 overflow-hidden px-4 pb-0 text-zinc-400 text-sm">
+                Discord checkout supports common payment options and direct staff assistance if you need help.
+              </div>
+            </div>
+            <div class="faq-item rounded-xl border border-white/10 bg-black/45 overflow-hidden">
+              <button type="button" class="faq-toggle w-full p-4 text-left font-semibold flex items-center justify-between">
+                Can I get help with setup?
+                <span class="text-neon">+</span>
+              </button>
+              <div class="faq-content hidden-fade max-h-0 overflow-hidden px-4 pb-0 text-zinc-400 text-sm">
+                Absolutely. We offer 24/7 support and setup guidance inside dedicated support tickets.
+              </div>
+            </div>
+            <div class="faq-item rounded-xl border border-white/10 bg-black/45 overflow-hidden">
+              <button type="button" class="faq-toggle w-full p-4 text-left font-semibold flex items-center justify-between">
+                Is this compatible with mobile?
+                <span class="text-neon">+</span>
+              </button>
+              <div class="faq-content hidden-fade max-h-0 overflow-hidden px-4 pb-0 text-zinc-400 text-sm">
+                This storefront is fully mobile-friendly. Product compatibility details are listed per item on Discord.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-black/55 relative z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-zinc-400">© 2026 TopCheats. All rights reserved.</p>
+        <div class="flex items-center gap-5 text-sm text-zinc-300">
+          <button type="button" class="discord-cta hover:text-neon transition">Discord</button>
+          <a href="support.html" class="hover:text-neon transition">Support</a>
+          <a href="support.html#terms" class="hover:text-neon transition">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="discordModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+      <div class="absolute inset-0 bg-black/70"></div>
+      <div class="relative w-full max-w-md rounded-2xl border border-neon/45 bg-zinc-950 p-6 shadow-neon">
+        <h4 class="text-xl font-bold">TopCheats Checkout</h4>
+        <p class="mt-3 text-zinc-300">Open Discord to create a ticket and complete your purchase.</p>
+        <div class="mt-5 flex gap-3">
+          <button type="button" id="closeModalBtn" class="px-4 py-2 rounded-lg border border-white/20 hover:border-neon transition">Close</button>
+          <a href="https://discord.gg/23MPGjfR4y" target="_blank" rel="noreferrer" class="px-4 py-2 rounded-lg bg-neon text-black font-semibold hover:shadow-neon transition">
+            Open Discord
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        function clearHashFromUrl() {
+          history.replaceState(null, "", location.pathname + location.search);
+        }
+        document.addEventListener("click", (e) => {
+          const a = e.target.closest('a[href^="#"]');
+          if (!a || a.getAttribute("target") === "_blank") return;
+          const href = a.getAttribute("href");
+          if (!href || href === "#") {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+            clearHashFromUrl();
+            return;
+          }
+          if (/^#[A-Za-z0-9_-]+$/.test(href)) {
+            e.preventDefault();
+            const el = document.getElementById(href.slice(1));
+            if (el) el.scrollIntoView({ behavior: "smooth" });
+            clearHashFromUrl();
+          }
+        });
+        window.addEventListener("DOMContentLoaded", () => {
+          const h = location.hash;
+          if (h && /^#[A-Za-z0-9_-]+$/.test(h)) {
+            const el = document.getElementById(h.slice(1));
+            if (el) {
+              el.scrollIntoView();
+              clearHashFromUrl();
+            }
+          }
+        });
+      })();
+
+      const modal = document.getElementById("discordModal");
+      const closeModalBtn = document.getElementById("closeModalBtn");
+      const ctas = document.querySelectorAll(".discord-cta");
+
+      ctas.forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
+        });
+      });
+
+      closeModalBtn.addEventListener("click", () => {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      });
+
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal || e.target.classList.contains("bg-black/70")) {
+          modal.classList.add("hidden");
+          modal.classList.remove("flex");
+        }
+      });
+
+      const searchInput = document.getElementById("productSearch");
+      const productCards = document.querySelectorAll("[data-product-card]");
+      const searchStatus = document.getElementById("searchStatus");
+
+      searchInput.addEventListener("input", () => {
+        const query = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        productCards.forEach((card) => {
+          const name = card.dataset.name.toLowerCase();
+          const text = card.textContent.toLowerCase();
+          const matches = name.includes(query) || text.includes(query);
+          card.classList.toggle("hidden", !matches);
+          if (matches) visibleCount++;
+        });
+
+        if (!query) {
+          searchStatus.textContent = "";
+          return;
+        }
+        searchStatus.textContent =
+          visibleCount > 0
+            ? `Showing ${visibleCount} product${visibleCount > 1 ? "s" : ""}.`
+            : "No products found. Try another keyword.";
+      });
+
+      const faqItems = document.querySelectorAll(".faq-item");
+      faqItems.forEach((item) => {
+        const button = item.querySelector(".faq-toggle");
+        const content = item.querySelector(".faq-content");
+        const symbol = button.querySelector("span");
+
+        button.addEventListener("click", () => {
+          const isOpen = content.classList.contains("show-fade");
+
+          faqItems.forEach((otherItem) => {
+            const otherContent = otherItem.querySelector(".faq-content");
+            const otherSymbol = otherItem.querySelector(".faq-toggle span");
+            otherContent.style.maxHeight = "0px";
+            otherContent.classList.remove("show-fade");
+            otherSymbol.textContent = "+";
+          });
+
+          if (!isOpen) {
+            content.classList.add("show-fade");
+            content.style.maxHeight = content.scrollHeight + "px";
+            content.style.paddingBottom = "16px";
+            symbol.textContent = "−";
+          } else {
+            content.style.paddingBottom = "0px";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
